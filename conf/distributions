@@ -1,0 +1,6 @@
+Suite: stable
+Codename: trixie
+Architectures: amd64
+Components: main
+Description: Win-emerge x64 github repository
+SignWith: E34A929FBEDF7AAF37A8562E7FE3668919D124E1

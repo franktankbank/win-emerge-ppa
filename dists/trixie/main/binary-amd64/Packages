@@ -1,0 +1,29 @@
+Package: win-emerge-archive-keyring
+Version: 1.0.0-1
+Architecture: all
+Maintainer: Frank Froggins <95054112+franktankbank@users.noreply.github.com>
+Priority: optional
+Section: misc
+Filename: pool/main/w/win-emerge-archive-keyring/win-emerge-archive-keyring_1.0.0-1_all.deb
+Size: 1440
+SHA256: 219b45ea9a7067981e782daa51bc81ce099fd36ea8a2491a50d36d3a5bcc99f0
+SHA1: f11e8f3b7875e19bcb12a6560dc2f48b3c5cf7b0
+MD5sum: 927044d9bd740ad6cb40daefe70fee23
+Description: OpenPGP archive certificates of win-emerge
+ win-emerge digitally signs its Release files. This package
+ contains the archive certificates used for that.
+
+Package: win-emerge-toolchain
+Version: 1.0.0-1
+Architecture: amd64
+Essential: yes
+Maintainer: Frank Froggins <95054112+franktankbank@users.noreply.github.com>
+Priority: optional
+Section: devel
+Filename: pool/main/w/win-emerge-toolchain/win-emerge-toolchain_1.0.0-1_amd64.deb
+Size: 83568584
+SHA256: f59eb13d43c990b24d65d3e88cc77346081554c24a6d4e9d51cfadfbf77088fc
+SHA1: 62e4d055392bfd8c4a3c1fb01f78d5f34abae9d5
+MD5sum: ccb0b7c7cb4e7b70fabe8ffa675e64de
+Description: mingw-w64 toolchain for win-emerge package manager wsl2 environment
+

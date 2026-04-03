@@ -1,0 +1,28 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Suite: stable
+Codename: trixie
+Date: Fri, 03 Apr 2026 14:45:19 UTC
+Architectures: amd64
+Components: main
+Description: Win-emerge x64 github repository
+MD5Sum:
+ 34b4b092e977acc71b96f9ddda2bd9ea 1095 main/binary-amd64/Packages
+ 25ac5b1cad20bccc8e1020a3f90f0ad1 578 main/binary-amd64/Packages.gz
+ 19114a3b45fd9d727d30c442a78a45c6 98 main/binary-amd64/Release
+SHA1:
+ d870be5b774262d90e403e4afcd80ae2ae5ca493 1095 main/binary-amd64/Packages
+ ec2007e66bb7a84dd904c5deb4aaacf9f0005968 578 main/binary-amd64/Packages.gz
+ 8904cdf4cb96659ba40d8ddce14a507b7688c6fe 98 main/binary-amd64/Release
+SHA256:
+ e2a1b2dc37a6ee2c982d2116697c7aa2aec55a3551928e0d43f726bade18feef 1095 main/binary-amd64/Packages
+ b0a25fced093a5ec6682adc1a8879f2fbb1625c87f7a456bcff12eaf1d51af64 578 main/binary-amd64/Packages.gz
+ 23e6d0d6f6b324dc90a0a09a54a4b8f41543a05a6c4a67c6df4a8169e85c89e3 98 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTjSpKfvt96rzeoVi5/42aJGdEk4QUCac/SgAAKCRB/42aJGdEk
+4Q6XAP9VAUSRGbZbQfx9tkmBlCnoQKDreUTzEm4kfrMS9joRtgD+I2XUzdUH79uM
+igzRcuzsTlOHGfI/8z7OEMA2dUEjkw0=
+=fbBA
+-----END PGP SIGNATURE-----
